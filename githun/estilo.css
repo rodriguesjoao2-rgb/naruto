@@ -1,0 +1,88 @@
+
+body {
+    background-color: #111;
+    color: white;
+}
+
+/* MENU */
+.navbar {
+    background-color: #080808;
+    border-bottom: 2px solid #e63900;
+}
+
+.navbar-brand {
+    color: #ff4500 !important;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #ff4500 !important;
+}
+
+/* INÍCIO */
+.hero {
+    background: linear-gradient(
+        135deg,
+        #111,
+        #501000,
+        #111
+    );
+
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+    color: #ff4500;
+}
+
+.hero p {
+    color: #ddd;
+}
+
+/* TÍTULOS */
+.titulo {
+    color: #ff4500;
+    margin-bottom: 25px;
+    border-left: 5px solid #ff4500;
+    padding-left: 12px;
+}
+
+/* PERSONAGENS */
+.personagem {
+    background-color: #222;
+    color: white;
+    border: 1px solid #8b2500;
+    transition: 0.3s;
+}
+
+.personagem:hover {
+    transform: translateY(-5px);
+    border-color: #ff4500;
+}
+
+.personagem h3 {
+    color: #ff6500;
+}
+
+/* CLÃS */
+.clan {
+    background-color: #222;
+    border-left: 4px solid #ff4500;
+    border-radius: 5px;
+}
+
+.clan h3 {
+    color: #ff6500;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #080808;
+    border-top: 2px solid #e63900;
+    color: #aaa;
+}
